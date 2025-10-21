@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Personal - Sebastián Gallardo</title>
+    <style>
+        /* 🌈 ESTILOS GENERALES */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #74b9ff, #a29bfe);
+            color: #2d3436;
+            scroll-behavior: smooth; /* desplazamiento suave */
+        }
+
+        /* 🧭 MENÚ DE NAVEGACIÓN */
+        nav {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            z-index: 10;
+            animation: fadeInDown 1s ease;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2d3436;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s, transform 0.3s;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #0984e3;
+            transform: scale(1.1);
+        }
+
+        /* 📦 SECCIONES */
+        section {
+            background-color: white;
+            border-radius: 15px;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            animation: fadeInUp 1s ease;
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        section h2 {
+            color: #0984e3;
+            margin-bottom: 10px;
+        }
+
+        section p {
+            line-height: 1.6;
+        }
+
+        /* 📸 FOTO CENTRAL */
+        .foto {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .foto img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid #0984e3;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .foto img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ✨ ANIMACIONES */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ⚓ PIE DE PÁGINA (FOOTER) */
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 14px;
+            background: rgba(0,0,0,0.2);
+        }
+
+        footer a {
+            color: #dfe6e9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            color: #74b9ff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🧭 MENÚ -->
+    <nav>
+        <a href="#sobre-mi">🧍 Sobre mí</a>
+        <a href="#proyectos">🧱 Proyectos</a>
+        <a href="#contacto">✉️ Contacto</a>
+    </nav>
+
+    <!-- 🧍 SECCIÓN SOBRE MÍ -->
+    <section id="sobre-mi">
+        <div class="foto">
+            <img src="mi_foto.jpg" alt="Foto de Sebastián">
+        </div>
+        <h2>🧍 Sobre mí</h2>
+        <p>Hola, soy Sebastián Gallardo. Trabajo como encargado en una marmolería, donde me especializo en medidas, cortes y diseño en piedra. Me apasiona aprender cosas nuevas, desde diseño digital hasta cocina y proyectos personales.</p>
+    </section>
+
+    <!-- 🧱 SECCIÓN PROYECTOS -->
+    <section id="proyectos">
+        <h2>🧱 Proyectos</h2>
+        <p>Actualmente estoy aprendiendo desarrollo web para crear páginas y diseños digitales. En el futuro me gustaría combinar esto con el trabajo en piedra o incluso con la idea de abrir un resto-bar creativo.</p>
+    </section>
+
+    <!-- ✉️ SECCIÓN CONTACTO -->
+    <section id="contacto">
+        <h2>✉️ Contacto</h2>
+        <p>📧 <strong>Email:</strong> sebagg4123@gmail.com</p>
+        <p>📱 <strong>Instagram:</strong> <a href="https://www.instagram.com/" target="_blank">@sebagg41</a></p>
+        <p>📱 <strong>WhatsApp:</strong> +543755655923
+    </section>
+
+    <!-- ⚓ PIE DE PÁGINA -->
+    <footer>
+        © 2025 Sebastián Gallardo — Creado con 💙 y pasión por el diseño  
+        <br>
+        <a href="#sobre-mi">Volver arriba ↑</a>
+    </footer>
+
+</body>
+</html>
+
